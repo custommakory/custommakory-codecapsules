@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://custommakory.codecapsules.dev/sitemap.xml
+Sitemap: https://custommakory-upmi.aws-eu-1.ccdns.co/sitemap.xml
